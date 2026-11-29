@@ -1,9 +1,8 @@
 name: Samsung vs Union News Update
 
 on:
-  schedule:
-    # KST 07:00 = UTC 22:00 (전날), 평일(월~금)만
-    - cron: '0 22 * * 1-5'
+  # 2026-11-29 사용자 요청으로 자동 실행 중단 (예약 삭제). 필요하면 아래 수동 실행만 가능.
+  # 예전 예약: KST 07:00 평일 — cron '0 22 * * 1-5'
   workflow_dispatch:   # 수동 실행 버튼
 
 jobs:
